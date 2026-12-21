@@ -57,6 +57,30 @@ class Rajesh:
 
 ---
 
+## 🤖 My Bots (Ask Botz)
+
+<div align="center">
+
+| Bot | What it does | Link |
+|:---|:---|:---:|
+| 🎬 **Stream Bot** | Turns Telegram files into fast streaming and download links | [![Open](https://img.shields.io/badge/Open-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_STREAM_BOT) |
+| 📁 **File Store Bot** | Saves files and shares them with one permanent link | [![Open](https://img.shields.io/badge/Open-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_FILESTORE_BOT) |
+| 📸 **Instagram Downloader Bot** | Downloads reels, posts and stories from Instagram | [![Open](https://img.shields.io/badge/Open-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://t.me/YOUR_INSTA_BOT) |
+| ▶️ **YouTube Downloader Bot** | Downloads videos and audio in your chosen quality | [![Open](https://img.shields.io/badge/Open-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://t.me/YOUR_YT_BOT) |
+| ✏️ **Renamer Bot** | Renames files and sets custom thumbnails | [![Open](https://img.shields.io/badge/Open-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_RENAMER_BOT) |
+| 🔎 **Auto Filter Bot** | Finds files in your channels and sends stream links | [![Open](https://img.shields.io/badge/Open-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_FILTER_BOT) |
+| 💳 **Subscription Bot** | Handles premium plans with UPI payments | [![Open](https://img.shields.io/badge/Open-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_SUB_BOT) |
+| ➕ **More coming soon** | New bots are added regularly | [![Channel](https://img.shields.io/badge/Updates-8A2BE2?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_UPDATES_CHANNEL) |
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Bots%20Running-24%2F7-brightgreen?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hosted%20On-DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white"/>
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
