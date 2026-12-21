@@ -27,7 +27,7 @@ class Rajesh:
     def __init__(self):
         self.brand    = "Ask Botz"
         self.role     = "Telegram Bot Developer & Operator"
-        self.location = "Thoothukudi, India 🇮🇳"
+        self.location = "Tamilnadu, India 🇮🇳"
         self.stack    = ["Python", "Pyrogram", "MongoDB", "Cloudflare Workers", "Linux"]
         self.hosting  = "DigitalOcean VPS (Singapore)"
 
