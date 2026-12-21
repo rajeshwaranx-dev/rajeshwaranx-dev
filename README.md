@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rajeshwaranx-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views"/>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rajeshwaranx-dev.rajeshwaranx-dev&left_color=gray&right_color=0e75b6" alt="views"/>
   <img src="https://img.shields.io/github/followers/rajeshwaranx-dev?style=for-the-badge&logo=github&color=8A2BE2" alt="followers"/>
   <a href="https://t.me/YOUR_TELEGRAM_USERNAME">
     <img src="https://img.shields.io/badge/Telegram-Ask%20Botz-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram"/>
@@ -45,7 +45,7 @@ class Rajesh:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,mongodb,redis,linux,ubuntu,nginx,docker,git,github,cloudflare,digitalocean,html,css&perline=8" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=python,js,nodejs,mongodb,redis,linux,ubuntu,nginx,docker,git,github,cloudflare,html,css&perline=7" alt="skills"/>
 </p>
 
 <p align="center">
@@ -90,10 +90,6 @@ class Rajesh:
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rajeshwaranx-dev&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajeshwaranx-dev&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
 </p>
 
 ---
